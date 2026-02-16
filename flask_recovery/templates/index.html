@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍜 Ramen Ordering System</title>
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="hero">
+    <img src="/static/ramen.png" class="ramen-img" alt="Ramen">
+    <div class="hero-title">🍜 Chef is a Robot! 🍜</div>
+</div>
+
+<div class="card">
+    <h3>Select Toppings</h3>
+    <button id="btn_egg" class="mode-btn" onclick="toggleEgg()">🥚 Add Egg</button>
+    <button id="btn_green" class="mode-btn" onclick="toggleGreen()">🥬 Add Green Onion</button>
+</div>
+
+<div class="card">
+    <button class="start-btn" onclick="pressStart()">ORDER NOW</button>
+</div>
+
+<div class="card">
+    <button class="stop-btn" onclick="pressStop()">CANCEL ORDER</button>
+</div>
+
+<div class="card"> 
+    <button id="btn_recovery" class="recovery-btn" onclick="pressRecovery()">SYSTEM RECOVERY</button>
+</div>
+
+<div class="card">
+    <h3>Estimated Time</h3>
+    <div id="timer" class="timer-display">06:00</div>
+    <hr>
+    <div id="progress_text" class="status-text">Status (0): Waiting for Order</div>
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
